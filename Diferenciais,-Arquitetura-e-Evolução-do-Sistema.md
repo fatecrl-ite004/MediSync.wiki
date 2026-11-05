@@ -94,8 +94,8 @@ A infraestrutura de comunicação audiovisual também deverá contar com HTTPS e
 
 O projeto possui um modelo inicial de entidade-relacionamento (MER), elaborado para representar as principais informações envolvidas no gerenciamento de consultas.
 
-[Modelo de entidade-relacionamento do MediSync](https://raw.githubusercontent.com/fatecrl-ite004/MediSync/main/MER/MER.jpeg)
-
+![Modelo de entidade-relacionamento do MediSync](https://raw.githubusercontent.com/fatecrl-ite004/MediSync/main/MER/MER.jpeg)
+ 
 [[Visualizar o arquivo original do MER](https://github.com/fatecrl-ite004/MediSync/blob/main/MER/MER.jpeg).
 O modelo apresenta as seguintes entidades e suas respectivas responsabilidades:
 
