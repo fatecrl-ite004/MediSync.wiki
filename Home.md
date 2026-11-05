@@ -59,8 +59,8 @@ Centralizar as informações relacionadas às consultas, reunindo agenda, pacien
 
 ## Navegação da documentação
 
-- [[Índice e Problema](https://chatgpt.com/c/%C3%8Dndice-e-Problema)](Índice-e-Problema)
-- [[Objetivos e Soluções](https://chatgpt.com/c/Objetivos-e-Solu%C3%A7%C3%B5es)](Objetivos-e-Soluções)
-- [[Funcionalidades e Recursos do Sistema](https://chatgpt.com/c/Funcionalidades-e-Recursos-do-Sistema)](Funcionalidades-e-Recursos-do-Sistema)
-- [[Diferenciais, Arquitetura e Evolução do Sistema](https://chatgpt.com/c/Diferenciais,-Arquitetura-e-Evolu%C3%A7%C3%A3o-do-Sistema)](Diferenciais,-Arquitetura-e-Evolução-do-Sistema)
-- [[Implementação, Validação e Próximas Etapas](https://chatgpt.com/c/Implementa%C3%A7%C3%A3o,-Valida%C3%A7%C3%A3o-e-Pr%C3%B3ximas-Etapas)](Implementação,-Validação-e-Próximas-Etapas)
+- [Índice e Problema](https://github.com/fatecrl-ite004/MediSync/wiki/Índice-e-Problema)
+- [Objetivos e Soluções](https://github.com/fatecrl-ite004/MediSync/wiki/Objetivos-e-Soluções)
+- [Funcionalidades e Recursos do Sistema](https://github.com/fatecrl-ite004/MediSync/wiki/Funcionalidades-e-Recursos-do-Sistema)
+- [Diferenciais, Arquitetura e Evolução do Sistema](https://github.com/fatecrl-ite004/MediSync/wiki/Diferenciais,-Arquitetura-e-Evolução-do-Sistema)
+- [Implementação, Validação e Próximas Etapas](https://github.com/fatecrl-ite004/MediSync/wiki/Implementação,-Validação-e-Próximas-Etapas)
