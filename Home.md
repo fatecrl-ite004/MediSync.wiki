@@ -22,7 +22,7 @@ Esta Wiki apresenta a proposta do MediSync, seus objetivos, funcionalidades, tec
 | Equipe | Luiz Henrique dos Passos Silva · Danilo Almeida Brito · Leandro Andrade dos Santos |
 | Público principal | Clínicas médicas particulares |
 | Versão documentada | Protótipo da área médica v0.5 |
-| Repositório | [[fatecrl-ite004/MediSync](https://github.com/fatecrl-ite004/MediSync)](https://github.com/fatecrl-ite004/MediSync) |
+| Repositório | [[fatecrl-ite004/MediSync](https://github.com/fatecrl-ite004/MediSync)]
 
 Situação do projeto: protótipo acadêmico em evolução, destinado à demonstração com dados fictícios. O MediSync ainda não representa um sistema clínico pronto para utilização em produção.
 
@@ -45,8 +45,8 @@ Centralizar as informações relacionadas às consultas, reunindo agenda, pacien
 
 ## Navegação da documentação
 
-- [[Índice e Problema](https://github.com/fatecrl-ite004/MediSync/wiki/%C3%8Dndice-e-Problema)](https://github.com/fatecrl-ite004/MediSync/wiki/Índice-e-Problema)
-- [[Objetivos e Soluções](https://github.com/fatecrl-ite004/MediSync/wiki/Objetivos-e-Solu%C3%A7%C3%B5es)](https://github.com/fatecrl-ite004/MediSync/wiki/Objetivos-e-Soluções)
-- [[Funcionalidades e Recursos do Sistema](https://github.com/fatecrl-ite004/MediSync/wiki/Funcionalidades-e-Recursos-do-Sistema)](https://github.com/fatecrl-ite004/MediSync/wiki/Funcionalidades-e-Recursos-do-Sistema)
-- [[Diferenciais, Arquitetura e Evolução do Sistema](https://github.com/fatecrl-ite004/MediSync/wiki/Diferenciais,-Arquitetura-e-Evolu%C3%A7%C3%A3o-do-Sistema)](https://github.com/fatecrl-ite004/MediSync/wiki/Diferenciais,-Arquitetura-e-Evolução-do-Sistema)
-- [[Implementação, Validação e Próximas Etapas](https://github.com/fatecrl-ite004/MediSync/wiki/Implementa%C3%A7%C3%A3o,-Valida%C3%A7%C3%A3o-e-Pr%C3%B3ximas-Etapas)](https://github.com/fatecrl-ite004/MediSync/wiki/Implementação,-Validação-e-Próximas-Etapas)
+- [Índice e Problema](https://github.com/fatecrl-ite004/MediSync/wiki/Índice-e-Problema)
+- [Objetivos e Soluções](https://github.com/fatecrl-ite004/MediSync/wiki/Objetivos-e-Soluções)
+- [Funcionalidades e Recursos do Sistema](https://github.com/fatecrl-ite004/MediSync/wiki/Funcionalidades-e-Recursos-do-Sistema)
+- [Diferenciais, Arquitetura e Evolução do Sistema](https://github.com/fatecrl-ite004/MediSync/wiki/Diferenciais,-Arquitetura-e-Evolução-do-Sistema)
+- [Implementação, Validação e Próximas Etapas](https://github.com/fatecrl-ite004/MediSync/wiki/Implementação,-Validação-e-Próximas-Etapas)
