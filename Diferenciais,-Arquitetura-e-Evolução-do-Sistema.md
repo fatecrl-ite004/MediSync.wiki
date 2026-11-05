@@ -1,18 +1,37 @@
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1><span>Diferenciais, Arquitetura e Evolução do Sistema</span></h1><h2><span>Diferenciais e referências de experiência</span></h2><p><span>Durante o desenvolvimento da proposta do MediSync, foram utilizadas referências de plataformas conhecidas para orientar a experiência de utilização e a organização de algumas funcionalidades.</span></p><p><span>Essas referências servem exclusivamente como inspiração de interface e experiência do usuário. Não representam parcerias, integrações ou vínculos comerciais com os serviços mencionados.</span></p>
+Referência da P1 | Padrão utilizado como inspiração | Aplicação no MediSync
+-- | -- | --
+LinkedIn | Organização de perfis profissionais. | Foto, capa, formação, experiência, CRM, especialidades e serviços do médico.
+WhatsApp | Comunicação direta e familiar. | Conversas, confirmações de leitura, silenciamento e notificações.
+Uber | Avaliação da experiência entre participantes. | Avaliações entre médico e paciente após a realização da consulta.
+
+<p><span>O MER é um artefato de planejamento e representa a estrutura inicial das informações necessárias ao sistema. Ele ainda não corresponde a um banco de dados integrado à API da versão v0.5.</span></p><p><span>Sua modelagem está concentrada no gerenciamento de agendamentos e poderá ser ampliada para contemplar outros módulos, como chat, telemedicina, avaliações e registros de atendimento.</span></p><p><span>A participação do atendente também poderá ser desenvolvida de forma mais completa em versões futuras, permitindo ampliar a utilização do MediSync para outros profissionais da clínica.</span></p><h2><span>Considerações sobre a evolução técnica</span></h2><p><span>A arquitetura e o modelo de dados apresentados demonstram a estrutura planejada para o MediSync e as tecnologias utilizadas no protótipo.</span></p><p><span>A evolução do projeto depende da integração progressiva dos módulos, da melhoria da persistência e da implementação de mecanismos adequados de segurança e controle de acesso.</span></p><p><span>Com isso, o MediSync busca evoluir de um protótipo acadêmico para uma plataforma mais completa, mantendo como objetivo central a integração entre médicos, pacientes e os processos de atendimento das clínicas particulares.</span></p></body></html><!--EndFragment-->
+</body>
+</html># Diferenciais, Arquitetura e Evolução do Sistema
+
 ## Diferenciais e referências de experiência
 
-A P1 utiliza padrões conhecidos de interface para tornar a proposta mais compreensível. As referências dizem respeito à experiência de uso; não indicam parceria ou integração com esses produtos.
+Durante o desenvolvimento da proposta do MediSync, foram utilizadas referências de plataformas conhecidas para orientar a experiência de utilização e a organização de algumas funcionalidades.
+
+Essas referências servem exclusivamente como inspiração de interface e experiência do usuário. Não representam parcerias, integrações ou vínculos comerciais com os serviços mencionados.
 
 | Referência da P1 | Padrão utilizado como inspiração | Aplicação no MediSync |
 | --- | --- | --- |
-| LinkedIn | Perfil profissional estruturado. | Foto, capa, formação, experiência, CRM, especialidades e serviços do médico. |
-| WhatsApp | Comunicação familiar e direta. | Conversas, confirmações de leitura, silenciamento e notificações. |
-| Uber | Avaliação bilateral da experiência. | Avaliações entre médico e paciente após a consulta. |
+| LinkedIn | Organização de perfis profissionais. | Foto, capa, formação, experiência, CRM, especialidades e serviços do médico. |
+| WhatsApp | Comunicação direta e familiar. | Conversas, confirmações de leitura, silenciamento e notificações. |
+| Uber | Avaliação da experiência entre participantes. | Avaliações entre médico e paciente após a realização da consulta. |
 
-O diferencial central é conectar esses recursos ao **mesmo atendimento**, com foco na organização da rotina médica. Não há nesta fase um estudo que comprove superioridade sobre plataformas concorrentes.
+O principal diferencial da proposta é reunir esses recursos em um único ambiente, conectando as informações ao mesmo atendimento. Dessa forma, o médico pode gerenciar consultas, acessar dados dos pacientes e manter a comunicação dentro da mesma plataforma.
+
+As referências utilizadas não representam uma comparação de desempenho ou superioridade em relação às plataformas existentes.
 
 ## Escopo do MVP e evolução
 
-**MVP** significa produto mínimo viável: a primeira versão delimitada para validar a proposta. Na P1, o MVP foi definido pelo conjunto de funções abaixo.
+MVP (Produto Mínimo Viável) é a primeira versão de um produto, desenvolvida com um conjunto delimitado de funcionalidades para apresentar e validar sua proposta.
+
+Na P1, o escopo inicial do MediSync foi definido considerando as principais necessidades da rotina médica e os recursos necessários para demonstrar a integração entre consultas, pacientes e comunicação.
 
 | Incluído no escopo inicial da P1 | Reservado para evolução |
 | --- | --- |
@@ -22,58 +41,96 @@ O diferencial central é conectar esses recursos ao **mesmo atendimento**, com f
 | Notificações configuráveis. | Pagamentos e convênios. |
 | Telemedicina com salas criadas pelo médico. | Prontuário clínico completo. |
 | Feedback, denúncia e avaliação. | Integrações externas de notificação. |
-| Tema noturno e acessibilidade básica. | Regras avançadas de fila de espera. |
-| Demonstração integrada dos fluxos. | Controles de segurança, auditoria, revisão LGPD e implantação de produção. |
+| Tema noturno e recursos básicos de acessibilidade. | Regras avançadas de fila de espera. |
+| Demonstração integrada dos principais fluxos. | Controles de segurança, auditoria, adequação à LGPD e implantação em produção. |
 
-### Evolução registrada após a base apresentada
+### Evolução após a P1: versão v0.5
 
-A versão v0.5 amplia a demonstração médica com gerenciamento de consultas, cadastro de pacientes, registros de atendimento, edição de perfil e navegação de retorno. Também adiciona **persistência em arquivo JSON local**.
+Após a definição inicial do projeto, a versão v0.5 ampliou a demonstração da área médica, incluindo funcionalidades de gerenciamento de consultas, cadastro de pacientes, registros de atendimento, edição do perfil profissional e navegação contextual.
 
-A persistência local é diferente do banco de dados definitivo planejado. A documentação não considera PostgreSQL, autenticação real ou prontuário completo como entregas concluídas.
+Outra evolução importante foi a inclusão da persistência dos dados em arquivo JSON local, permitindo manter os registros da demonstração mesmo após reiniciar o backend.
+
+É importante diferenciar essa implementação do banco de dados definitivo planejado. O armazenamento em JSON atende ao cenário de demonstração local, enquanto o PostgreSQL permanece como uma etapa futura de evolução.
+
+Portanto, funcionalidades como autenticação completa, prontuário eletrônico completo e integração com PostgreSQL não devem ser consideradas entregas concluídas da versão atual.
 
 ## Tecnologias e arquitetura
 
+O MediSync utiliza tecnologias voltadas ao desenvolvimento da interface, processamento das operações do sistema e comunicação entre os participantes.
+
+### Tecnologias utilizadas
+
 | Camada | Tecnologia | Responsabilidade |
 | --- | --- | --- |
-| Interface | React, TypeScript e Vite. | Telas, navegação, formulários e configurações. |
-| API | Node.js e Express. | Regras e operações de consultas, pacientes, registros e comunicação. |
-| Eventos em tempo real | Socket.IO. | Mensagens e eventos de atualização. |
-| Comunicação audiovisual | WebRTC. | Base para chamadas de voz e vídeo. |
-| Persistência atual | Arquivo JSON local. | Armazenamento demonstrativo da versão v0.5. |
-| Persistência planejada | PostgreSQL. | Banco de dados definitivo e integridade dos relacionamentos. |
+| Interface | React, TypeScript e Vite. | Construção das telas, componentes, navegação e configurações. |
+| Backend | Node.js. | Execução das operações e regras do servidor. |
+| API | Express. | Organização das rotas e comunicação entre frontend e backend. |
+| Eventos em tempo real | Socket.IO. | Comunicação de mensagens e atualização de eventos. |
+| Comunicação audiovisual | WebRTC. | Comunicação de voz e vídeo entre os participantes. |
+| Persistência atual | Arquivo JSON local. | Armazenamento dos dados da versão v0.5. |
+| Persistência planejada | PostgreSQL. | Armazenamento estruturado e gerenciamento dos relacionamentos. |
+
+### Arquitetura do sistema
+
+A arquitetura do MediSync é dividida principalmente entre frontend e backend.
+
+O frontend é responsável pela interface utilizada pelos participantes, permitindo acessar as funcionalidades de agenda, pacientes, perfil e comunicação.
+
+O backend recebe as solicitações realizadas pela interface, executa as regras de funcionamento e gerencia a persistência dos dados.
+
+Para complementar essa comunicação, o sistema utiliza Socket.IO para eventos em tempo real e WebRTC como base para as chamadas de voz e vídeo.
 
 ```mermaid
 flowchart TD
-  U["Médico e paciente"] --> F["Interface React e TypeScript"]
-  F --> A["API Node.js e Express"]
-  F <--> R["Socket.IO e WebRTC"]
-  A --> D["Arquivo JSON local na v0.5"]
-  D -. "evolução planejada" .-> P["PostgreSQL"]
+    U["Médico e paciente"] --> F["Interface React e TypeScript"]
+    F --> A["API Node.js e Express"]
+    F <--> R["Socket.IO e WebRTC"]
+    A --> D["Arquivo JSON local na v0.5"]
+    D -. "Evolução planejada" .-> P["PostgreSQL"]
 ```
 
-O diagrama representa os principais componentes e a evolução do armazenamento. O WebRTC utiliza sinalização por eventos e mídia entre participantes; a mídia não é armazenada no arquivo JSON.
+O diagrama apresenta os principais componentes da arquitetura e a evolução prevista para o armazenamento dos dados.
 
-Na base descrita pela P1, os dados permaneciam em memória. No repositório v0.5, são gravados em `backend/data/medisync.json`. Esse armazenamento atende à demonstração local de uma instância e não substitui uma solução de banco multiusuário.
+Na comunicação audiovisual, o WebRTC é responsável pela transmissão de mídia entre os participantes, enquanto os eventos de sinalização auxiliam no estabelecimento da conexão. A mídia das chamadas não é armazenada no arquivo JSON.
 
-Para produção, ainda é necessário implementar autenticação e autorização em todas as rotas e eventos, controles de acesso às consultas, auditoria, proteção e tratamento adequado dos dados. A infraestrutura audiovisual também exige HTTPS e estratégia de conectividade, incluindo TURN quando necessário.
+Na base apresentada inicialmente na P1, os dados permaneciam em memória. Na versão v0.5, a persistência foi ampliada para gravação em `backend/data/medisync.json`, permitindo conservar os dados localmente.
+
+Esse modelo atende à demonstração em uma única instância do sistema, mas não substitui um banco de dados preparado para operações multiusuário e implantação em produção.
+
+Para uma utilização real em clínicas, ainda será necessário implementar autenticação e autorização adequadas nas rotas e nos eventos, controles de acesso às informações dos pacientes, auditoria das operações e mecanismos de proteção dos dados.
+
+A infraestrutura de comunicação audiovisual também deverá contar com HTTPS e uma estratégia de conectividade adequada, incluindo servidores TURN quando necessários.
 
 ## Modelo de dados
 
-O repositório contém um modelo inicial para as entidades relacionadas ao agendamento:
+O projeto possui um modelo inicial de entidade-relacionamento (MER), elaborado para representar as principais informações envolvidas no gerenciamento de consultas.
 
-![Modelo de entidade-relacionamento do MediSync](https://raw.githubusercontent.com/fatecrl-ite004/MediSync/main/MER/MER.jpeg)
+[Modelo de entidade-relacionamento do MediSync](https://raw.githubusercontent.com/fatecrl-ite004/MediSync/main/MER/MER.jpeg)
 
-[Visualizar o arquivo original do MER](https://github.com/fatecrl-ite004/MediSync/blob/main/MER/MER.jpeg).
+[[Visualizar o arquivo original do MER](https://github.com/fatecrl-ite004/MediSync/blob/main/MER/MER.jpeg).
+O modelo apresenta as seguintes entidades e suas respectivas responsabilidades:
 
 | Entidade do diagrama | Papel na modelagem |
 | --- | --- |
 | Especialidade | Classificação da área de atuação médica. |
-| Médico | Dados profissionais e vínculo com a especialidade. |
-| Horário | Data, hora e disponibilidade relacionadas ao médico. |
-| Paciente | Dados cadastrais do paciente. |
-| Atendente | Dados do profissional de atendimento administrativo. |
-| Consulta | Ligação entre paciente, médico, horário, atendente e status. |
-| Status da consulta | Descrição da situação do agendamento. |
-| Histórico da consulta | Registro de mudanças de status, data de alteração e motivo. |
+| Médico | Armazenamento dos dados profissionais e vínculo com a especialidade. |
+| Horário | Representação da data, hora e disponibilidade relacionadas ao médico. |
+| Paciente | Armazenamento dos dados cadastrais do paciente. |
+| Atendente | Representação do profissional responsável pelo atendimento administrativo. |
+| Consulta | Relacionamento entre paciente, médico, horário, atendente e situação do agendamento. |
+| Status da consulta | Identificação da situação em que o agendamento se encontra. |
+| Histórico da consulta | Registro das alterações de status, datas e respectivos motivos. |
 
-O modelo é um **artefato de planejamento**, não um banco já integrado à API. Ele se concentra no agendamento e ainda precisa evoluir para contemplar os módulos de chat, salas, avaliações e registros clínicos. A implementação completa do papel de atendente também permanece fora da demonstração atual.
+O MER é um artefato de planejamento e representa a estrutura inicial das informações necessárias ao sistema. Ele ainda não corresponde a um banco de dados integrado à API da versão v0.5.
+
+Sua modelagem está concentrada no gerenciamento de agendamentos e poderá ser ampliada para contemplar outros módulos, como chat, telemedicina, avaliações e registros de atendimento.
+
+A participação do atendente também poderá ser desenvolvida de forma mais completa em versões futuras, permitindo ampliar a utilização do MediSync para outros profissionais da clínica.
+
+## Considerações sobre a evolução técnica
+
+A arquitetura e o modelo de dados apresentados demonstram a estrutura planejada para o MediSync e as tecnologias utilizadas no protótipo.
+
+A evolução do projeto depende da integração progressiva dos módulos, da melhoria da persistência e da implementação de mecanismos adequados de segurança e controle de acesso.
+
+Com isso, o MediSync busca evoluir de um protótipo acadêmico para uma plataforma mais completa, mantendo como objetivo central a integração entre médicos, pacientes e os processos de atendimento das clínicas particulares.
