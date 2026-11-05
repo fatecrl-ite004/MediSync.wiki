@@ -1,15 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1><span>Diferenciais, Arquitetura e Evolução do Sistema</span></h1><h2><span>Diferenciais e referências de experiência</span></h2><p><span>Durante o desenvolvimento da proposta do MediSync, foram utilizadas referências de plataformas conhecidas para orientar a experiência de utilização e a organização de algumas funcionalidades.</span></p><p><span>Essas referências servem exclusivamente como inspiração de interface e experiência do usuário. Não representam parcerias, integrações ou vínculos comerciais com os serviços mencionados.</span></p>
-Referência da P1 | Padrão utilizado como inspiração | Aplicação no MediSync
--- | -- | --
-LinkedIn | Organização de perfis profissionais. | Foto, capa, formação, experiência, CRM, especialidades e serviços do médico.
-WhatsApp | Comunicação direta e familiar. | Conversas, confirmações de leitura, silenciamento e notificações.
-Uber | Avaliação da experiência entre participantes. | Avaliações entre médico e paciente após a realização da consulta.
-
-<p><span>O MER é um artefato de planejamento e representa a estrutura inicial das informações necessárias ao sistema. Ele ainda não corresponde a um banco de dados integrado à API da versão v0.5.</span></p><p><span>Sua modelagem está concentrada no gerenciamento de agendamentos e poderá ser ampliada para contemplar outros módulos, como chat, telemedicina, avaliações e registros de atendimento.</span></p><p><span>A participação do atendente também poderá ser desenvolvida de forma mais completa em versões futuras, permitindo ampliar a utilização do MediSync para outros profissionais da clínica.</span></p><h2><span>Considerações sobre a evolução técnica</span></h2><p><span>A arquitetura e o modelo de dados apresentados demonstram a estrutura planejada para o MediSync e as tecnologias utilizadas no protótipo.</span></p><p><span>A evolução do projeto depende da integração progressiva dos módulos, da melhoria da persistência e da implementação de mecanismos adequados de segurança e controle de acesso.</span></p><p><span>Com isso, o MediSync busca evoluir de um protótipo acadêmico para uma plataforma mais completa, mantendo como objetivo central a integração entre médicos, pacientes e os processos de atendimento das clínicas particulares.</span></p></body></html><!--EndFragment-->
-</body>
-</html># Diferenciais, Arquitetura e Evolução do Sistema
+# Diferenciais, Arquitetura e Evolução do Sistema
 
 ## Diferenciais e referências de experiência
 
