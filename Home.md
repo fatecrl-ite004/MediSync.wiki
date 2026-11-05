@@ -1,20 +1,6 @@
 <html>
 <body>
-<html><head></head><body><h1><span>MediSync</span></h1><h3><span>Sistema de agendamento e comunicação médica</span></h3><p><span>O MediSync é um projeto acadêmico desenvolvido no curso de Tecnologia em Sistemas para Internet da FATEC Rubens Lara. A proposta é reunir agendamento, comunicação e acompanhamento de consultas em uma única plataforma, facilitando a organização da rotina de clínicas médicas particulares.</span></p><p><span>O projeto busca melhorar a conexão entre médicos, pacientes e profissionais da recepção, evitando que informações importantes sobre os atendimentos fiquem distribuídas em diferentes ferramentas.</span></p><p><span>O foco inicial do desenvolvimento está na experiência do médico, com funcionalidades voltadas ao gerenciamento de consultas, cadastro de pacientes, comunicação e acompanhamento dos atendimentos.</span></p><p><span>Esta Wiki apresenta a proposta do MediSync, seus objetivos, funcionalidades, tecnologias utilizadas e a evolução do protótipo.</span></p><h2><span>Informações do projeto</span></h2>
-
-Informação | Descrição
--- | --
-Projeto | MediSync
-Instituição | FATEC Rubens Lara
-Curso | Tecnologia em Sistemas para Internet
-Equipe | Luiz Henrique dos Passos Silva · Danilo Almeida Brito · Leandro Andrade dos Santos
-Público principal | Clínicas médicas particulares
-Versão documentada | Protótipo da área médica v0.5
-Repositório | fatecrl-ite004/MediSync
-
-<p><span>O desenvolvimento inicial prioriza a área médica para validar as principais funcionalidades antes de ampliar a plataforma para outros profissionais da clínica.</span></p><h2><span>Objetivo principal</span></h2><p><span>Centralizar as informações relacionadas às consultas, reunindo agenda, pacientes, comunicação e acompanhamento dos atendimentos em uma experiência integrada.</span></p><h2><span>Navegação da documentação</span></h2><ul><li><p><a href="https://chatgpt.com/c/%C3%8Dndice-e-Problema"><span>Índice e Problema</span></a></p></li><li><p><a href="https://chatgpt.com/c/Objetivos-e-Solu%C3%A7%C3%B5es"><span>Objetivos e Soluções</span></a></p></li><li><p><a href="https://chatgpt.com/c/Funcionalidades-e-Recursos-do-Sistema"><span>Funcionalidades e Recursos do Sistema</span></a></p></li><li><p><a href="https://chatgpt.com/c/Diferenciais,-Arquitetura-e-Evolu%C3%A7%C3%A3o-do-Sistema"><span>Diferenciais, Arquitetura e Evolução do Sistema</span></a></p></li><li><p><a href="https://chatgpt.com/c/Implementa%C3%A7%C3%A3o,-Valida%C3%A7%C3%A3o-e-Pr%C3%B3ximas-Etapas"><span>Implementação, Validação e Próximas Etapas</span></a></p></li></ul></body></html>
-</body>
-</html>
+<html><head></head><body><h1><span>MediSync</span></h1>
 
 ### Sistema de agendamento e comunicação médica
 
@@ -59,8 +45,8 @@ Centralizar as informações relacionadas às consultas, reunindo agenda, pacien
 
 ## Navegação da documentação
 
-- [Índice e Problema](https://github.com/fatecrl-ite004/MediSync/wiki/Índice-e-Problema)
-- [Objetivos e Soluções](https://github.com/fatecrl-ite004/MediSync/wiki/Objetivos-e-Soluções)
-- [Funcionalidades e Recursos do Sistema](https://github.com/fatecrl-ite004/MediSync/wiki/Funcionalidades-e-Recursos-do-Sistema)
-- [Diferenciais, Arquitetura e Evolução do Sistema](https://github.com/fatecrl-ite004/MediSync/wiki/Diferenciais,-Arquitetura-e-Evolução-do-Sistema)
-- [Implementação, Validação e Próximas Etapas](https://github.com/fatecrl-ite004/MediSync/wiki/Implementação,-Validação-e-Próximas-Etapas)
+- [[Índice e Problema](https://github.com/fatecrl-ite004/MediSync/wiki/%C3%8Dndice-e-Problema)](https://github.com/fatecrl-ite004/MediSync/wiki/Índice-e-Problema)
+- [[Objetivos e Soluções](https://github.com/fatecrl-ite004/MediSync/wiki/Objetivos-e-Solu%C3%A7%C3%B5es)](https://github.com/fatecrl-ite004/MediSync/wiki/Objetivos-e-Soluções)
+- [[Funcionalidades e Recursos do Sistema](https://github.com/fatecrl-ite004/MediSync/wiki/Funcionalidades-e-Recursos-do-Sistema)](https://github.com/fatecrl-ite004/MediSync/wiki/Funcionalidades-e-Recursos-do-Sistema)
+- [[Diferenciais, Arquitetura e Evolução do Sistema](https://github.com/fatecrl-ite004/MediSync/wiki/Diferenciais,-Arquitetura-e-Evolu%C3%A7%C3%A3o-do-Sistema)](https://github.com/fatecrl-ite004/MediSync/wiki/Diferenciais,-Arquitetura-e-Evolução-do-Sistema)
+- [[Implementação, Validação e Próximas Etapas](https://github.com/fatecrl-ite004/MediSync/wiki/Implementa%C3%A7%C3%A3o,-Valida%C3%A7%C3%A3o-e-Pr%C3%B3ximas-Etapas)](https://github.com/fatecrl-ite004/MediSync/wiki/Implementação,-Validação-e-Próximas-Etapas)
