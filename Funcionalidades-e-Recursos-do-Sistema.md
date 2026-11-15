@@ -1,3 +1,7 @@
+> **Contexto histórico:** esta página registra uma etapa anterior à revisão de 14/11/2026. Para funcionalidades atuais, instalação, chamadas simuladas e limites de privacidade, consulte a [Entrega final](Entrega-final). A proposta original permanece preservada abaixo.
+
+
+
 ### Agenda e gerenciamento de consultas
 
 O painel apresenta consultas e acessos para a rotina médica. A agenda v0.5 oferece cadastro, pesquisa por paciente ou serviço, filtros por data e status, reagendamento, cancelamento com motivo, início e conclusão do atendimento.
@@ -41,11 +45,15 @@ A proposta de lembretes da P1 não deve ser confundida com uma integração já 
 
 A regra central apresentada na P1 é que **somente o médico cria a sala**. O paciente entra quando há uma sala disponível e vinculada à sua consulta.
 
-1. O médico seleciona uma consulta elegível.
-2. Cria uma sala de voz ou vídeo.
-3. O paciente recebe uma notificação.
-4. Os participantes entram e autorizam o uso de câmera e microfone.
-5. A sala é encerrada de acordo com as ações do atendimento.
+- O médico seleciona uma consulta elegível.
+
+- Cria uma sala de voz ou vídeo.
+
+- O paciente recebe uma notificação.
+
+- Os participantes entram e autorizam o uso de câmera e microfone.
+
+- A sala é encerrada de acordo com as ações do atendimento.
 
 Na versão v0.5, consultas canceladas ou concluídas não podem abrir novas salas; salas vinculadas são encerradas quando a consulta é concluída ou cancelada. Para demonstrar os dois participantes, utiliza-se a consulta de **João Silva**, pois os demais cadastros de exemplo não possuem login próprio.
 
