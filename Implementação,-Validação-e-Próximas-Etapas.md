@@ -1,12 +1,21 @@
+> **Contexto histórico:** esta página registra uma etapa anterior à revisão de 14/11/2026. Para funcionalidades atuais, instalação, chamadas simuladas e limites de privacidade, consulte a [Entrega final](Entrega-final). A proposta original permanece preservada abaixo.
+
+
+
 ## Design, navegação e acessibilidade
 
 A experiência busca facilitar a localização das ações e manter o usuário no contexto do atendimento, tanto no computador quanto no celular.
 
 - **Navegação contextual:** abrir o chat pela agenda permite retornar à agenda; abrir pelo painel permite retornar ao painel.
+
 - **Preferências centralizadas:** a troca entre tema claro e escuro fica nas configurações.
+
 - **Adaptação de layout:** a interface utiliza estilos responsivos; em telas pequenas, a navegação inferior permite acessar os módulos.
+
 - **Apoio à leitura:** estão disponíveis narrador, alto contraste e texto ampliado.
+
 - **Formulários:** a versão v0.5 inclui retorno de erros, estados vazios, foco contido nos formulários modais e aviso antes de descartar alterações.
+
 - **Saída da chamada:** ao deixar a chamada, câmera e microfone são liberados.
 
 A existência desses recursos não representa certificação de acessibilidade ou validação em todos os dispositivos. A continuidade do projeto inclui revisar legibilidade, contraste, teclado, áreas de toque e comportamento em diferentes tamanhos de tela.
@@ -17,7 +26,7 @@ A existência desses recursos não representa certificação de acessibilidade o
 
 A versão documentada utiliza **Node.js 20 ou superior**, npm e Git. Os comandos abaixo são para PowerShell no Windows.
 
-```powershell
+```text
 git clone https://github.com/fatecrl-ite004/MediSync.git
 cd MediSync
 ```
@@ -26,7 +35,7 @@ Na pasta principal, o arquivo `INICIAR-WINDOWS.bat` facilita a instalação das 
 
 ### Terminal 1 — backend
 
-```powershell
+```text
 cd backend
 npm.cmd ci
 npm.cmd start
@@ -36,7 +45,7 @@ npm.cmd start
 
 Abra outro terminal na pasta principal do projeto e execute:
 
-```powershell
+```text
 cd frontend
 npm.cmd ci
 npm.cmd run dev
@@ -44,22 +53,30 @@ npm.cmd run dev
 
 | Serviço | Endereço local |
 | --- | --- |
-| Interface | http://localhost:5173 |
-| API | http://localhost:3000 |
+| Interface | [http://localhost:5173](http://localhost:5173) |
+| API | [http://localhost:3000](http://localhost:3000) |
 
 Mantenha os dois terminais abertos. No macOS ou Linux, use `npm` no lugar de `npm.cmd`.
 
 ### Roteiro de demonstração da versão v0.5
 
-1. Entre como médica e abra **Consultas**.
-2. Cadastre um paciente fictício e agende uma consulta futura.
-3. Confira a busca, os filtros e o reagendamento.
-4. Inicie o atendimento, registre e salve o resumo e as orientações.
-5. Conclua a consulta e confira seu histórico.
-6. Abra um chat pela agenda e retorne usando **Voltar**.
-7. Edite o perfil e confira o tema em **Configurações**.
-8. Para a telemedicina, use uma consulta elegível de João Silva, com a médica em uma janela e João em uma janela anônima.
-9. Reinicie o backend para conferir a permanência dos dados salvos.
+- Entre como médica e abra **Consultas**.
+
+- Cadastre um paciente fictício e agende uma consulta futura.
+
+- Confira a busca, os filtros e o reagendamento.
+
+- Inicie o atendimento, registre e salve o resumo e as orientações.
+
+- Conclua a consulta e confira seu histórico.
+
+- Abra um chat pela agenda e retorne usando **Voltar**.
+
+- Edite o perfil e confira o tema em **Configurações**.
+
+- Para a telemedicina, use uma consulta elegível de João Silva, com a médica em uma janela e João em uma janela anônima.
+
+- Reinicie o backend para conferir a permanência dos dados salvos.
 
 ### Verificações disponíveis
 
@@ -104,14 +121,19 @@ A divisão sugerida na apresentação distribuía problema e proposta para o pri
 ### Fontes do projeto
 
 - **Apresentação inicial da P1:** `MediSync_Apresentacao_Premium(1).pptx`, com dez slides. Base para a proposta, o público, os diferenciais e o escopo.
+
 - **[README do projeto](https://github.com/fatecrl-ite004/MediSync/blob/main/README.md):** descrição da versão v0.5 e instruções de execução.
+
 - **[Frontend](https://github.com/fatecrl-ite004/MediSync/blob/main/frontend/package.json)** e **[backend](https://github.com/fatecrl-ite004/MediSync/blob/main/backend/package.json):** tecnologias, versão e comandos disponíveis.
+
 - **[Modelo de dados](https://github.com/fatecrl-ite004/MediSync/blob/main/MER/MER.jpeg):** modelagem inicial disponibilizada no repositório.
 
 ### Referências para edição
 
 - [Sobre wikis — GitHub Docs](https://docs.github.com/pt/communities/documenting-your-project-with-wikis/about-wikis).
+
 - [Adicionar ou editar páginas de wiki — GitHub Docs](https://docs.github.com/pt/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages).
+
 - [Sintaxe básica de Markdown — GitHub Docs](https://docs.github.com/pt/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
 
 ### Como manter esta documentação viva
