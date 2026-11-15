@@ -1,3 +1,7 @@
+> **Contexto histórico:** esta página registra uma etapa anterior à revisão de 14/11/2026. Para funcionalidades atuais, instalação, chamadas simuladas e limites de privacidade, consulte a [Entrega final](Entrega-final). A proposta original permanece preservada abaixo.
+
+
+
 # Diferenciais, Arquitetura e Evolução do Sistema
 
 ## Diferenciais e referências de experiência
@@ -69,7 +73,11 @@ O backend recebe as solicitações realizadas pela interface, executa as regras 
 
 Para complementar essa comunicação, o sistema utiliza Socket.IO para eventos em tempo real e WebRTC como base para as chamadas de voz e vídeo.
 
-```mermaid
+Loading
+
+  
+
+```text
 flowchart TD
     U["Médico e paciente"] --> F["Interface React e TypeScript"]
     F --> A["API Node.js e Express"]
@@ -95,7 +103,7 @@ A infraestrutura de comunicação audiovisual também deverá contar com HTTPS e
 O projeto possui um modelo inicial de entidade-relacionamento (MER), elaborado para representar as principais informações envolvidas no gerenciamento de consultas.
 
 ![Modelo de entidade-relacionamento do MediSync](https://raw.githubusercontent.com/fatecrl-ite004/MediSync/main/MER/MER.jpeg)
- 
+
 [[Visualizar o arquivo original do MER](https://github.com/fatecrl-ite004/MediSync/blob/main/MER/MER.jpeg).
 O modelo apresenta as seguintes entidades e suas respectivas responsabilidades:
 
