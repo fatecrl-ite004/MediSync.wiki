@@ -1,19 +1,36 @@
+> **Contexto histórico:** esta página registra uma etapa anterior à revisão de 14/11/2026. Para funcionalidades atuais, instalação, chamadas simuladas e limites de privacidade, consulte a [Entrega final](Entrega-final). A proposta original permanece preservada abaixo.
+
+
+
 ## Índice
 
-1. [Problema e contexto](#problema-e-contexto)
-2. [Público-alvo](#público-alvo)
-3. [Objetivos](#objetivos)
-4. [Solução e jornada de atendimento](#solução-e-jornada-de-atendimento)
-5. [Funcionalidades e regras](#funcionalidades-e-regras)
-6. [Diferenciais e referências de experiência](#diferenciais-e-referências-de-experiência)
-7. [Escopo do MVP e evolução](#escopo-do-mvp-e-evolução)
-8. [Tecnologias e arquitetura](#tecnologias-e-arquitetura)
-9. [Modelo de dados](#modelo-de-dados)
-10. [Design, navegação e acessibilidade](#design-navegação-e-acessibilidade)
-11. [Execução e demonstração](#execução-e-demonstração)
-12. [Próximas etapas](#próximas-etapas)
-13. [Organização da apresentação da P1](#organização-da-apresentação-da-p1)
-14. [Fontes e manutenção da wiki](#fontes-e-manutenção-da-wiki)
+- [Problema e contexto](#problema-e-contexto)
+
+- [Público-alvo](#p%C3%BAblico-alvo)
+
+- [Objetivos](#objetivos)
+
+- [Solução e jornada de atendimento](#solu%C3%A7%C3%A3o-e-jornada-de-atendimento)
+
+- [Funcionalidades e regras](#funcionalidades-e-regras)
+
+- [Diferenciais e referências de experiência](#diferenciais-e-refer%C3%AAncias-de-experi%C3%AAncia)
+
+- [Escopo do MVP e evolução](#escopo-do-mvp-e-evolu%C3%A7%C3%A3o)
+
+- [Tecnologias e arquitetura](#tecnologias-e-arquitetura)
+
+- [Modelo de dados](#modelo-de-dados)
+
+- [Design, navegação e acessibilidade](#design-navega%C3%A7%C3%A3o-e-acessibilidade)
+
+- [Execução e demonstração](#execu%C3%A7%C3%A3o-e-demonstra%C3%A7%C3%A3o)
+
+- [Próximas etapas](#pr%C3%B3ximas-etapas)
+
+- [Organização da apresentação da P1](#organiza%C3%A7%C3%A3o-da-apresenta%C3%A7%C3%A3o-da-p1)
+
+- [Fontes e manutenção da wiki](#fontes-e-manuten%C3%A7%C3%A3o-da-wiki)
 
 ## Problema e contexto
 
