@@ -1,3 +1,7 @@
+> **Contexto histórico:** esta página registra uma etapa anterior à revisão de 14/11/2026. Para funcionalidades atuais, instalação, chamadas simuladas e limites de privacidade, consulte a [Entrega final](Entrega-final). A proposta original permanece preservada abaixo.
+
+
+
 ## Objetivos
 
 ### Objetivo geral
@@ -7,11 +11,17 @@ Centralizar o agendamento, a comunicação e o acompanhamento de consultas em um
 ### Objetivos específicos
 
 - Apresentar o médico por meio de um perfil com CRM, especialidades e informações profissionais.
+
 - Organizar consultas por horário, paciente e situação do atendimento.
+
 - Vincular as conversas ao contexto de cada consulta.
+
 - Reunir notificações e preferências de comunicação na plataforma.
+
 - Permitir a criação de salas de voz ou vídeo pelo médico para consultas elegíveis.
+
 - Oferecer feedback, denúncia e avaliação da experiência.
+
 - Validar os fluxos do protótipo antes da integração de um banco de dados definitivo.
 
 ## Solução e jornada de atendimento
