@@ -1,52 +1,34 @@
-<html>
-<body>
-<html><head></head><body><h1><span>MediSync</span></h1>
+# MediSync
 
-### Sistema de agendamento e comunicação médica
+Sistema de agendamento e comunicação médica — protótipo acadêmico v0.5, revisão de entrega de **15/11/2026**.
 
-O MediSync é um projeto acadêmico desenvolvido no curso de Tecnologia em Sistemas para Internet da FATEC Rubens Lara. A proposta é reunir agendamento, comunicação e acompanhamento de consultas em uma única plataforma, facilitando a organização da rotina de clínicas médicas particulares.
-
-O projeto busca melhorar a conexão entre médicos, pacientes e profissionais da recepção, evitando que informações importantes sobre os atendimentos fiquem distribuídas em diferentes ferramentas.
-
-O foco inicial do desenvolvimento está na experiência do médico, com funcionalidades voltadas ao gerenciamento de consultas, cadastro de pacientes, comunicação e acompanhamento dos atendimentos.
-
-Esta Wiki apresenta a proposta do MediSync, seus objetivos, funcionalidades, tecnologias utilizadas e a evolução do protótipo.
-
-## Informações do projeto
+O MediSync reúne agenda, acompanhamento de consultas e mensagens em uma interface web responsiva. A área do paciente prioriza poucas ações por tela, linguagem simples e agendamento em três etapas; a área médica reúne agenda, pacientes fictícios e registros demonstrativos.
 
 | Informação | Descrição |
-|---|---|
-| Projeto | MediSync |
+| --- | --- |
 | Instituição | FATEC Rubens Lara |
 | Curso | Tecnologia em Sistemas para Internet |
 | Equipe | Luiz Henrique dos Passos Silva · Danilo Almeida Brito · Leandro Andrade dos Santos |
-| Público principal | Clínicas médicas particulares |
-| Versão documentada | Protótipo da área médica v0.5 |
-| Repositório | [[fatecrl-ite004/MediSync](https://github.com/fatecrl-ite004/MediSync)]
+| Público da proposta | Clínicas médicas particulares, médicos e pacientes |
+| Repositório oficial da disciplina | [fatecrl-ite004/MediSync](https://github.com/fatecrl-ite004/MediSync) |
+| Protótipo funcional | Execução local com Node.js 24, React/Vite e API Express |
 
-Situação do projeto: protótipo acadêmico em evolução, destinado à demonstração com dados fictícios. O MediSync ainda não representa um sistema clínico pronto para utilização em produção.
+> Demonstração com dados fictícios. Login simulado, persistência JSON e chamadas simuladas, sem captura de câmera ou microfone. O projeto não está pronto para operação clínica ou comercial; a revisão não certifica conformidade integral com a LGPD ou WCAG.
 
-## Público-alvo
+## Documentação atual
 
-O público principal do MediSync são clínicas médicas particulares que precisam organizar os agendamentos e melhorar a comunicação relacionada aos atendimentos.
+- [Entrega final](Entrega-final): relação dos requisitos da atividade com os arquivos entregues.
+- [Protótipo e demonstração](Prototipo-e-demonstracao): instalação, build e roteiro de apresentação.
+- [Arquitetura e modelos](Arquitetura-e-modelos): componentes, modelo inicial e persistência atual.
+- [Privacidade e acessibilidade](Privacidade-e-acessibilidade): revisão, riscos e limites.
+- [Documentos e anexos](Documentos-e-anexos): plano de marketing, apresentação P1, telas web/mobile e versões históricas.
 
-| Público | Necessidade | Participação no sistema |
-|---|---|---|
-| Clínicas particulares | Organizar os atendimentos e facilitar a comunicação entre os envolvidos. | Público principal da proposta. |
-| Médicos | Gerenciar consultas, pacientes e informações dos atendimentos. | Usuários prioritários do protótipo. |
-| Pacientes | Consultar informações, receber avisos e manter contato com o médico. | Participam dos fluxos demonstrativos. |
-| Recepção | Auxiliar na organização de horários e informações dos pacientes. | Participação prevista na evolução do sistema. |
+## Proposta e evolução
 
-O desenvolvimento inicial prioriza a área médica para validar as principais funcionalidades antes de ampliar a plataforma para outros profissionais da clínica.
+- [Índice e Problema](Índice-e-Problema).
+- [Objetivos e Soluções](Objetivos-e-Soluções).
+- [Funcionalidades e Recursos do Sistema](Funcionalidades-e-Recursos-do-Sistema).
+- [Diferenciais, Arquitetura e Evolução do Sistema](Diferenciais,-Arquitetura-e-Evolução-do-Sistema).
+- [Implementação, Validação e Próximas Etapas](Implementação,-Validação-e-Próximas-Etapas).
 
-## Objetivo principal
-
-Centralizar as informações relacionadas às consultas, reunindo agenda, pacientes, comunicação e acompanhamento dos atendimentos em uma experiência integrada.
-
-## Navegação da documentação
-
-- [Índice e Problema](https://github.com/fatecrl-ite004/MediSync/wiki/Índice-e-Problema)
-- [Objetivos e Soluções](https://github.com/fatecrl-ite004/MediSync/wiki/Objetivos-e-Soluções)
-- [Funcionalidades e Recursos do Sistema](https://github.com/fatecrl-ite004/MediSync/wiki/Funcionalidades-e-Recursos-do-Sistema)
-- [Diferenciais, Arquitetura e Evolução do Sistema](https://github.com/fatecrl-ite004/MediSync/wiki/Diferenciais,-Arquitetura-e-Evolução-do-Sistema)
-- [Implementação, Validação e Próximas Etapas](https://github.com/fatecrl-ite004/MediSync/wiki/Implementação,-Validação-e-Próximas-Etapas)
+Essas páginas preservam a documentação anterior. As páginas da entrega acima descrevem as revisões mais recentes. A recepção, múltiplas clínicas, PostgreSQL, autenticação real e atendimento audiovisual permanecem como evolução.
